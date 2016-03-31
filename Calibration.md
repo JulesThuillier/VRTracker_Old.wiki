@@ -1,5 +1,9 @@
 *This page will explain how the calibration sequence works and help you go through your first calibration.*
 
+You can find complementary informations in video here :
+
+[![Calibration video](http://img.youtube.com/vi/LpB0AteUH7A/0.jpg)](http://www.youtube.com/watch?v=LpB0AteUH7A "Calibration video")
+
 ## How does it works ?
 The goal of the calibration is to determine the real position and orientation of each camera in the real world. This is done by each 2D point recorded by the cameras to a real word position (in 3D). When each camera has at least 4 sets of 2D points associated to real world positions, an algorithm can determine the camera position and orientation.
 
