@@ -1,6 +1,10 @@
 # Installation
 *This page will explain you how to deploy the VR Tracker system. From unpacking to getting ready for calibration*
 
+You can find complementary informations in video here :
+
+[![Installation video](http://img.youtube.com/vi/g8TE6hJ54_0/0.jpg)](http://www.youtube.com/watch?v=g8TE6hJ54_0 "Installation video")
+
 ## Package content
 - Cameras
 - Micro USB cables (one per camera)
