@@ -18,7 +18,7 @@ Now you will have to iterate the following sequence until all cameras have seen 
 
 - Move the tag to a know real world position
 - Enter that position in X Y Z fields (Z is height). The position usually is given in cm, but if you give the position in inches, then it will output in inches !
-[Position calibration](http://julesthuillier.com/vrtracker/wp-content/uploads/2016/03/Capture-d’écran-2016-03-31-à-16.57.05.png)
+![Position claibration](http://julesthuillier.com/vrtracker/wp-content/uploads/2016/03/Capture-d’écran-2016-03-31-à-16.57.05.png)
 - Click "Add new calibration point"
 - The tag color will change to Red for 1 second while the cameras detect the 2D positions
 
